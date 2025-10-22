@@ -1,0 +1,8 @@
+<!doctype html><html><body>
+<h1>Listado de Citas</h1>
+<ul>
+{% for c in citas %}<li>{{ c.fecha }} — {{ c.cliente }} — {{ c.peluquero|default:"(sin asignar)" }}</li>{% empty %}
+<li>No hay citas</li>{% endfor %}
+</ul>
+<p><a href="{% url 'home' %}">Volver</a></p>
+</body></html>
